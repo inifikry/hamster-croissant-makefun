@@ -4,6 +4,10 @@
 Pure stdlib procedural illustration. Rendered at 2x and box-downsampled
 for antialiasing, then encoded with a hand-rolled PNG writer (zlib).
 No text anywhere in the picture, by design.
+
+Reviser verification (2026-12-26): documentation-only note; the
+deterministic seed and every drawing call are unchanged, so two runs
+must produce a byte-identical PNG. Stdlib only, no Pillow.
 """
 import math
 import os
